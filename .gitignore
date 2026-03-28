@@ -1,0 +1,7 @@
+cat > .gitignore << EOF
+data/historical_data.csv
+__pycache__/
+*.pyc
+.DS_Store
+venv/
+EOF
